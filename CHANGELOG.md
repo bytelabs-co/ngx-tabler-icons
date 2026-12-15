@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 0.0.60 (2026-12-15)
+
 ## 0.0.59 (2026-12-13)
 
 ## 0.0.58 (2026-12-10)
